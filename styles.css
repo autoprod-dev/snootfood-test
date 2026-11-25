@@ -274,3 +274,5 @@ summary { cursor: pointer; font-weight: 900; }
 .swap { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 14px 0 4px; font-size: 14px; color: var(--ink); opacity: .9; }
 .swap .pill { min-height: 40px; padding: 0 16px; font: inherit; font-weight: 800; color: var(--ink); background: var(--soft); border: 0; cursor: pointer; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .swap .pill[hidden] { display: none; }
+
+#apCopyright, footer.ap-copy{text-align:center;margin:24px 12px;font-size:11px;opacity:.75;}
